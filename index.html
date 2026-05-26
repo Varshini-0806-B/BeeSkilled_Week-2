@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Vision | Interactive Gallery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="gallery-header">
+        <h1>Creative Vision</h1>
+        <p>A modern, interactive image gallery.</p>
+    </header>
+
+    <main class="gallery-container">
+        <!-- Gallery Items -->
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/10/800/600" alt="Nature landscape" loading="lazy">
+            <div class="overlay">
+                <span>View Image</span>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/11/800/600" alt="Forest and mist" loading="lazy">
+            <div class="overlay">
+                <span>View Image</span>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/12/800/600" alt="Ocean waves" loading="lazy">
+            <div class="overlay">
+                <span>View Image</span>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/13/800/600" alt="Mountain peak" loading="lazy">
+            <div class="overlay">
+                <span>View Image</span>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/14/800/600" alt="Ocean view" loading="lazy">
+            <div class="overlay">
+                <span>View Image</span>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/15/800/600" alt="Waterfall" loading="lazy">
+            <div class="overlay">
+                <span>View Image</span>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/16/800/600" alt="Coastal landscape" loading="lazy">
+            <div class="overlay">
+                <span>View Image</span>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/17/800/600" alt="River through forest" loading="lazy">
+            <div class="overlay">
+                <span>View Image</span>
+            </div>
+        </div>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn" aria-label="Close lightbox">&times;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Expanded view">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+@echo off
+echo Opening Modern Interactive Gallery...
+start index.html
